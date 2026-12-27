@@ -98,6 +98,7 @@ To practise without risking anything: `freexplorer-rs new-image practice.img --s
 - **macOS:** [macFUSE](https://macfuse.github.io), which needs your approval in System Settings and a restart, so the Install driver button can only open its download page.
 
 **NEW WAY** To build it yourself, download the repo and double click "build-freexplorer.bat" and that's it.
+
 **OLD WAY** To build it yourself you need [Rust](https://rustup.rs) 1.95 or newer: see [docs/BUILDING.md](docs/BUILDING.md).
 
 ## Sources
