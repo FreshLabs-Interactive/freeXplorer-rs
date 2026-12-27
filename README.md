@@ -97,7 +97,8 @@ To practise without risking anything: `freexplorer-rs new-image practice.img --s
 - **Linux:** FUSE 3 (`sudo apt install fuse3`) for mounting; the Install driver button installs it with apt, dnf, pacman or zypper. For the window, OpenGL and the usual desktop libraries, which any desktop has. The Browse buttons use `xdg-desktop-portal`; without one, type the path instead.
 - **macOS:** [macFUSE](https://macfuse.github.io), which needs your approval in System Settings and a restart, so the Install driver button can only open its download page.
 
-To build it yourself you need [Rust](https://rustup.rs) 1.95 or newer: see [docs/BUILDING.md](docs/BUILDING.md).
+**NEW WAY** To build it yourself, download the repo and double click "build-freexplorer.bat" and that's it.
+**OLD WAY** To build it yourself you need [Rust](https://rustup.rs) 1.95 or newer: see [docs/BUILDING.md](docs/BUILDING.md).
 
 ## Sources
 
